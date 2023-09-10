@@ -9,5 +9,7 @@ Welcome to the your-tribe-for-life-profile-card wiki!
 
 [4. Integreren 📌](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/4.-Integreren-📌)
 
+[5. Testen 👥](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/5.-Testen-👥)
+
 
 
