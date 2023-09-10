@@ -1,1 +1,4 @@
 Welcome to the your-tribe-for-life-profile-card wiki!
+
+
+[1. Analyseren 🔎](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/1.-Analyseren-🔎)
