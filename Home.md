@@ -4,3 +4,6 @@ Welcome to the your-tribe-for-life-profile-card wiki!
 [1. Analyseren 🔎](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/1.-Analyseren-🔎)
 
 [2. Ontwerpen 🎨](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/2.-Ontwerpen-🎨)
+
+[3. Bouwen 🛠](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/3.-Bouwen-🛠)
+
