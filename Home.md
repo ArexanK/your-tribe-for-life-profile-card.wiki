@@ -7,3 +7,7 @@ Welcome to the your-tribe-for-life-profile-card wiki!
 
 [3. Bouwen 🛠](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/3.-Bouwen-🛠)
 
+[4. Integreren 📌](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/4.-Integreren-📌)
+
+
+
