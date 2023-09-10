@@ -11,5 +11,7 @@ Welcome to the your-tribe-for-life-profile-card wiki!
 
 [5. Testen 👥](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/5.-Testen-👥)
 
+[6. Daily Log Process](https://github.com/ArexanK/your-tribe-for-life-profile-card/wiki/6.-Daily-Log-Process)
+
 
 
